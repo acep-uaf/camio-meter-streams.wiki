@@ -1,3 +1,0 @@
-- Explanation of data_pipeline.sh
-- Step-by-step usage instructions
-- Troubleshooting
