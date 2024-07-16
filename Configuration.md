@@ -19,36 +19,7 @@
     chmod 600 config.yml
     chmod 600 archive_config.yml
     ```
-
-### Archive Configuration File
-Configures file archiving from multiple local sources to their respective remote destinations.
-
-```yaml
-# ==============================================================================
-# Archive Configuration File
-# Configures file archiving from multiple local sources to their respective remote destinations.
-# ==============================================================================
-# Hostname or IP address of the destination server
-host: ""
-credentials:
-  user: ""
-  ssh_key_path: ""
-
-# Optional bandwidth limit in Kb/s
-bandwidth_limit: ""
-
-# Enable or disable cleanup process
-enable_cleanup: true
-
-directories:
-  - source: ""
-    destination: ""
-    retention_days:
-
-  - source: ""
-    destination: ""
-    retention_days: 
-```
+### Data Pipeline (download) Configuration File
 
 ```yaml
 # ==============================================================================
@@ -89,4 +60,34 @@ meters:
       username: ""  # Optional FTP username override for this meter
       password: ""  # Optional FTP password override for this meter
 
+```
+
+### Archive Configuration File
+Configures file archiving from multiple local sources to their respective remote destinations.
+
+```yaml
+# ==============================================================================
+# Archive Configuration File
+# Configures file archiving from multiple local sources to their respective remote destinations.
+# ==============================================================================
+# Hostname or IP address of the destination server
+host: ""
+credentials:
+  user: ""
+  ssh_key_path: ""
+
+# Optional bandwidth limit in Kb/s
+bandwidth_limit: ""
+
+# Enable or disable cleanup process
+enable_cleanup: true
+
+directories:
+  - source: ""
+    destination: ""
+    retention_days:
+
+  - source: ""
+    destination: ""
+    retention_days: 
 ```
