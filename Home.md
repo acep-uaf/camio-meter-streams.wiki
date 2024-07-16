@@ -1,6 +1,6 @@
 Welcome to the camio-meter-streams wiki!
 
-# SEL-735 Meter Event Data Pipeline
+# Meter Event Data Pipeline
 
 Welcome to the SEL-735 Meter Event Data Pipeline documentation. This Wiki contains all the necessary information to get started, configure, run, test and maintain the data pipeline.
 
