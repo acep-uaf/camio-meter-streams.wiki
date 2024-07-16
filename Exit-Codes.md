@@ -113,7 +113,7 @@ This page provides an explanation of the exit codes used in the data pipeline sc
 - Description: Metadata/Checksum creation or file generation failure.
 - When Encountered: There was an error generating metadata or checksums for files.
 
-STREAMS_LOCK_FAIL
+`STREAMS_LOCK_FAIL`
 - Code: 233
 - Description: Failed to acquire lock.
 - When Encountered: The script could not acquire a lock, which is necessary to prevent concurrent modifications.
