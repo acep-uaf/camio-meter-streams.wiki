@@ -1,3 +1,0 @@
-- Detailed explanation of configuration files
-- Example configurations
-- Security considerations
