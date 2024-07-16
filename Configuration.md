@@ -22,11 +22,6 @@
 ### Data Pipeline (download) Configuration File
 
 ```yaml
-# ==============================================================================
-# Configuration File for SEL735 Event Data Collection
-# Contains settings for application, download location, credentials, and meters.
-# ==============================================================================
-
 # General settings for the application
 application:
   name: "Event Data Collection"
@@ -62,14 +57,23 @@ meters:
 
 ```
 
+#### Explanation of Fields
+- **bandwidth_limit**:
+  - **Description**: Specifies the maximum download speed.
+  - **Usage**: Set in bytes per second. Use suffixes like K for Kilobytes (e.g., 100K for 102400 bytes).
+  - **Example**: bandwidth_limit: "500K" limits the download speed to 500 KB/s.
+- **max_age_days**:
+  - **Description**: Limits the age of the files to be downloaded.
+  - **Usage**: Specify the maximum age of files to download, in days. If left empty, all available files are downloaded.
+  - **Example**: `max_age_days: 30` downloads only files from the last 30 days.
+- **credentials** (default and override):
+  - **Description**: Default specifies the FTP credentials. Override credentials can be provided for specific meters.
+  - **Usage**: Set default FTP credentials under credentials. Use the credentials field under each meter to override the default credentials if needed. These overrides are optional and can be left empty.
+
 ### Archive Configuration File
 Configures file archiving from multiple local sources to their respective remote destinations.
 
 ```yaml
-# ==============================================================================
-# Archive Configuration File
-# Configures file archiving from multiple local sources to their respective remote destinations.
-# ==============================================================================
 # Hostname or IP address of the destination server
 host: ""
 credentials:
@@ -91,3 +95,13 @@ directories:
     destination: ""
     retention_days: 
 ```
+#### Explanation of Fields
+
+- **bandwidth_limit**:
+  - **Description**: Specifies the maximum transfer rate, specified in units per second.
+  - **Usage**: The value can be suffixed with a string to indicate a size multiplier and may be a fractional value (e.g., --bwlimit=1.5m). If no suffix is specified, the default value is `K`. A value of 0 or no value specifies no limit.
+  - **Example**: `bandwidth_limit: "500"` limits the transfer speed to 500 Kb/s.
+- **retention_days**:
+  - **Description**: Specifies the number of days to retain files before they are cleaned up.
+  - **Usage**: Set the retention period for files in each directory.
+  - **Example**: `retention_days: 30` retains files for 30 days before they are removed by the cleanup process.
