@@ -25,4 +25,4 @@ Ensure you have the following before running the pipeline:
 
     **Note**: You can check your SSH connection with `ssh -T git@github.com`
 
-3. Set up [Configuration]()
+3. Set up [Configuration](Configuration)
