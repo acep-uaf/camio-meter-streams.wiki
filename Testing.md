@@ -1,0 +1,3 @@
+- Overview of the testing setup
+- Instructions for running tests
+- Adding new tests
