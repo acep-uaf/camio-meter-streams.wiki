@@ -12,6 +12,4 @@ Welcome to the SEL-735 Meter Event Data Pipeline documentation. This Wiki contai
 - [Archive Pipeline](Archive-Pipeline)
 - [Cleanup Process](Cleanup-Process)
 - [Testing](Testing)
-- [Advanced Topics](Advanced-Topics)
 - [Diagrams](Diagrams)
-- [FAQ](FAQ)
