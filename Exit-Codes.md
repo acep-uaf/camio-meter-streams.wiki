@@ -5,7 +5,7 @@ This page provides an explanation of the exit codes used in the data pipeline sc
 |----------------------------------|-----------------------------|------|----------------------------------------------------------------|
 | **General Execution Codes**      | `STREAMS_SUCCESS`           | 0    | Successful completion.                                         |
 |                                  | `STREAMS_SIGINT`            | 130  | Script interrupted by SIGINT (Ctrl+C).                         |
-|                                  | `STREAMS_SIGQUIT`           | 131  | Script interrupted by SIGQUIT (Ctrl+\).                        |
+|                                  | `STREAMS_SIGQUIT`           | 131  | Script interrupted by SIGQUIT (Ctrl+\ ).                        |
 |                                  | `STREAMS_SIGTERM`           | 143  | Script terminated by SIGTERM.                                  |
 |                                  | `STREAMS_UNKNOWN`           | 199  | Unknown error.                                                 |
 | **Argument and Configuration**   | `STREAMS_INVALID_ARGS`      | 200  | Invalid arguments provided.                                    |
