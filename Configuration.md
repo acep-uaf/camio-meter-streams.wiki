@@ -31,8 +31,8 @@ application:
 download_directory: ""
 
 # Configuration settings
-location: ""    # Geographic location of the data collection
-data_type: ""   # Type of data being collected
+location: ""    
+data_type: ""  
 
 # bytes/s, 0 means unlimited, Suffixes are supported, e.g. 100K means 102400.
 bandwidth_limit: "0"
